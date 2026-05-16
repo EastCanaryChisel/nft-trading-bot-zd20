@@ -1,4 +1,4 @@
-# 
+# premium NFT Rarity Sniper for nft trading bot | early-mint-access & slippage-control is the best nft trading bot, featuring early-mint-access and slippage-control. Fast, smart,
 
 
 
